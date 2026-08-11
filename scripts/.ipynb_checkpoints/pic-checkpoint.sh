@@ -1,0 +1,2 @@
+
+python /root/autodl-tmp/AL_SPI-main/fig_feas.py --dataset_name SPD_real --dataset_path "/root/autodl-tmp/AL_SPI-main/data/SPD_real" --num_generate_photon 5 --network 'res18' --batchsize_al_forward 512 --classifier_dim 512,512,11 --training_mode 2 --classifier_type Linear --num_workers 8
